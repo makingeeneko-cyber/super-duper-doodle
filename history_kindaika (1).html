@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>欧米の近代化と日本の開国｜中学社会まとめ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;700&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f1b2d;
+    --deep: #1a2e4a;
+    --gold: #c9a84c;
+    --gold-light: #f0d080;
+    --crimson: #8b1a1a;
+    --cream: #f5efe0;
+    --warm: #e8d8b8;
+    --text: #1a1208;
+    --accent-blue: #2a5f8a;
+    --accent-green: #2d6a4a;
+    --accent-red: #8b2020;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background-color: var(--navy);
+    color: var(--cream);
+    font-family: 'Noto Sans JP', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(201,168,76,0.15) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(42,95,138,0.2) 0%, transparent 50%),
+      linear-gradient(160deg, #0a1220 0%, #0f1b2d 40%, #1a0a05 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 60px 20px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(201,168,76,0.04) 60px, rgba(201,168,76,0.04) 61px),
+      repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(201,168,76,0.04) 60px, rgba(201,168,76,0.04) 61px);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 6px 20px;
+    border-radius: 2px;
+    margin-bottom: 32px;
+    animation: fadeUp 0.8s ease forwards;
+  }
+
+  .hero h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.3;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+
+  .hero h1 span {
+    color: var(--gold);
+    display: block;
+  }
+
+  .hero-sub {
+    font-size: clamp(0.85rem, 2vw, 1.1rem);
+    color: rgba(245,239,224,0.65);
+    text-align: center;
+    max-width: 600px;
+    margin-top: 24px;
+    line-height: 1.8;
+    animation: fadeUp 0.8s 0.4s ease both;
+  }
+
+  .hero-flow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: fadeUp 0.8s 0.6s ease both;
+  }
+
+  .flow-chip {
+    background: rgba(201,168,76,0.12);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    font-size: 0.78rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  .flow-arrow {
+    color: var(--gold);
+    font-size: 1.1rem;
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: rgba(245,239,224,0.4);
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    animation: bounce 2s infinite;
+  }
+
+  .scroll-hint::after {
+    content: '▼';
+    font-size: 0.9rem;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== MAIN CONTAINER ===== */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ===== TIMELINE ===== */
+  .timeline-section {
+    background: var(--navy);
+    padding: 80px 0;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .section-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.5em;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .section-header h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+    font-weight: 700;
+  }
+
+  .timeline {
+    position: relative;
+    padding: 0 0 0 40px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 14px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), rgba(201,168,76,0.1));
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 48px;
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: all 0.6s ease;
+  }
+
+  .tl-item.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .tl-dot {
+    position: absolute;
+    left: -34px;
+    top: 4px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.55rem;
+    color: var(--gold);
+  }
+
+  .tl-year {
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    margin-bottom: 4px;
+  }
+
+  .tl-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 6px;
+  }
+
+  .tl-desc {
+    font-size: 0.88rem;
+    color: rgba(245,239,224,0.7);
+    line-height: 1.75;
+  }
+
+  /* ===== CONTENT CARDS ===== */
+  .content-section {
+    padding: 80px 0;
+  }
+
+  .content-section:nth-child(even) {
+    background: rgba(255,255,255,0.02);
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    padding: 32px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease, border-color 0.3s ease;
+  }
+
+  .card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .card:hover {
+    border-color: rgba(201,168,76,0.6);
+    transform: translateY(-4px) !important;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--card-accent, var(--gold));
+  }
+
+  .card-icon {
+    font-size: 2rem;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .card-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+    color: var(--card-accent, var(--gold));
+    font-family: 'Cinzel', serif;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .card h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--cream);
+  }
+
+  .card p {
+    font-size: 0.88rem;
+    color: rgba(245,239,224,0.75);
+    line-height: 1.9;
+  }
+
+  .card ul {
+    margin-top: 12px;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .card ul li {
+    font-size: 0.85rem;
+    color: rgba(245,239,224,0.75);
+    padding: 4px 0 4px 16px;
+    position: relative;
+    line-height: 1.7;
+  }
+
+  .card ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--card-accent, var(--gold));
+  }
+
+  /* ===== HIGHLIGHT BOX ===== */
+  .highlight {
+    background: linear-gradient(135deg, rgba(201,168,76,0.12), rgba(201,168,76,0.04));
+    border: 1px solid rgba(201,168,76,0.4);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    padding: 20px 24px;
+    margin: 24px 0;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--gold-light);
+  }
+
+  .highlight strong {
+    color: var(--gold);
+  }
+
+  /* ===== BIG CARD (full width) ===== */
+  .big-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    padding: 40px;
+    margin-top: 32px;
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .big-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .big-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 24px;
+  }
+
+  @media (max-width: 640px) {
+    .two-col { grid-template-columns: 1fr; }
+  }
+
+  .col-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+
+  /* ===== TREATY TABLE ===== */
+  .treaty-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    font-size: 0.86rem;
+  }
+
+  .treaty-table th {
+    background: rgba(201,168,76,0.2);
+    color: var(--gold-light);
+    font-family: 'Noto Serif JP', serif;
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+
+  .treaty-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    color: rgba(245,239,224,0.8);
+    vertical-align: top;
+    line-height: 1.7;
+  }
+
+  .treaty-table tr:hover td {
+    background: rgba(201,168,76,0.05);
+  }
+
+  .bad-tag {
+    background: rgba(139,26,26,0.3);
+    border: 1px solid rgba(139,26,26,0.5);
+    color: #ff9090;
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 2px;
+  }
+
+  /* ===== SUMMARY SECTION ===== */
+  .summary-section {
+    background: linear-gradient(160deg, #0a1220, #1a0a05);
+    padding: 80px 0 100px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .summary-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(ellipse at 30% 50%, rgba(201,168,76,0.1) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .flow-diagram {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 48px;
+  }
+
+  .flow-box {
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.4);
+    padding: 16px 22px;
+    text-align: center;
+    border-radius: 4px;
+    min-width: 130px;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .flow-box.visible {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .flow-box .year {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    color: var(--gold);
+    letter-spacing: 0.2em;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .flow-box .event {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--cream);
+  }
+
+  .flow-connector {
+    font-size: 1.5rem;
+    color: var(--gold);
+    opacity: 0.6;
+  }
+
+  /* ===== KEYWORD SECTION ===== */
+  .keyword-section {
+    padding: 60px 0;
+    background: rgba(255,255,255,0.02);
+  }
+
+  .keyword-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .keyword-item {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.25);
+    padding: 10px 20px;
+    border-radius: 2px;
+    font-size: 0.88rem;
+    color: var(--cream);
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+  }
+
+  .keyword-item:hover {
+    background: rgba(201,168,76,0.15);
+    border-color: var(--gold);
+    color: var(--gold-light);
+  }
+
+  .keyword-item .kw-ruby {
+    display: block;
+    font-size: 0.62rem;
+    color: rgba(245,239,224,0.5);
+    margin-top: 2px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #07101c;
+    padding: 30px;
+    text-align: center;
+    color: rgba(245,239,224,0.3);
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    border-top: 1px solid rgba(201,168,76,0.15);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    .timeline { padding-left: 28px; }
+    .big-card { padding: 24px; }
+    .card { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========= HERO ========= -->
+<section class="hero">
+  <div class="hero-badge">CHUGAKU SHAKAI｜中学社会 2年生</div>
+  <h1>欧米の近代化・進出と<span>日本の開国</span></h1>
+  <p class="hero-sub">
+    18〜19世紀、ヨーロッパとアメリカは革命と工業化で大きく変わった。<br>
+    その波は遠く離れた日本にも押し寄せてくる。
+  </p>
+  <div class="hero-flow">
+    <span class="flow-chip">市民革命</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">産業革命</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">帝国主義</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">アジア進出</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">日本の開国</span>
+  </div>
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<!-- ========= 1. 市民革命 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 01</span>
+      <h2>市民革命 — 「王様の時代」の終わり</h2>
+    </div>
+    <div class="highlight">
+      <strong>ポイント：</strong>それまでは「王様がすべてを決める」絶対王政が当たり前だった。
+      しかし市民たちが「自由と平等を！」と立ち上がり、政治のしくみを大きく変えた。
+    </div>
+    <div class="card-grid">
+      <div class="card" style="--card-accent: #4a90d9;">
+        <span class="card-icon">🇺🇸</span>
+        <span class="card-tag">1775〜1783年</span>
+        <h3>アメリカ独立革命</h3>
+        <p>イギリスの植民地だった北アメリカ13州が独立を求めて戦い、1776年に<strong style="color:#f0d080">独立宣言</strong>を発表。「すべての人間は平等に作られた」という考え方が世界に広まった。</p>
+        <ul>
+          <li>初の民主共和制国家が誕生</li>
+          <li>「国民が国を作る」という考えの先駆け</li>
+          <li>フランス革命にも大きな影響を与えた</li>
+        </ul>
+      </div>
+      <div class="card" style="--card-accent: #d94a4a;">
+        <span class="card-icon">🇫🇷</span>
+        <span class="card-tag">1789年〜</span>
+        <h3>フランス革命</h3>
+        <p>貧しい市民への重税に怒った民衆がバスティーユ牢獄を襲撃して革命が始まった。<strong style="color:#f0d080">「自由・平等・友愛」</strong>のスローガンのもと、ルイ16世が処刑され王政が廃止された。</p>
+        <ul>
+          <li>人権宣言「人は生まれながらに自由で平等」</li>
+          <li>その後ナポレオンが登場し欧州を席巻</li>
+          <li>ナポレオン法典が近代法の基礎に</li>
+        </ul>
+      </div>
+      <div class="card" style="--card-accent: #4aad6a;">
+        <span class="card-icon">🏛️</span>
+        <span class="card-tag">背景思想</span>
+        <h3>啓蒙思想とは？</h3>
+        <p>「理性で世界を変えられる」という考え方。ロック・ルソー・モンテスキューなどの思想家が、市民革命のバックボーンになった。</p>
+        <ul>
+          <li>ロック：社会契約論・抵抗権</li>
+          <li>ルソー：人民主権・一般意志</li>
+          <li>モンテスキュー：三権分立</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 2. 産業革命 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 02</span>
+      <h2>産業革命 — 機械が世界を変えた</h2>
+    </div>
+    <div class="highlight">
+      <strong>ポイント：</strong>18世紀後半、イギリスで「手仕事→機械」に変わる大革命が起きた。
+      工場・蒸気機関・鉄道が登場し、大量生産が可能になった。これが後の「帝国主義」の原動力となる。
+    </div>
+    <div class="card-grid">
+      <div class="card" style="--card-accent: #c9873c;">
+        <span class="card-icon">⚙️</span>
+        <span class="card-tag">技術革新</span>
+        <h3>蒸気機関の発明</h3>
+        <p>ワットが改良した蒸気機関は、工場・船・鉄道に使われ、人や物の移動速度を劇的に上げた。「モノを早く・安く・大量に」つくれるようになった。</p>
+      </div>
+      <div class="card" style="--card-accent: #7a5c9a;">
+        <span class="card-icon">🏭</span>
+        <span class="card-tag">社会変化</span>
+        <h3>資本主義社会の成立</h3>
+        <p>工場オーナー（資本家）が労働者を雇って利益を上げる「資本主義」が発展。一方で労働者は劣悪な環境で働かされ、貧富の差が拡大した。</p>
+      </div>
+      <div class="card" style="--card-accent: #3c9ab0;">
+        <span class="card-icon">🚂</span>
+        <span class="card-tag">社会インフラ</span>
+        <h3>鉄道・交通革命</h3>
+        <p>1825年イギリスで世界初の鉄道が開通。人・物・情報の流れが加速し、国内市場が統一され、海外進出への足がかりにもなった。</p>
+      </div>
+    </div>
+    <div class="big-card">
+      <h3 style="font-family:'Noto Serif JP',serif; font-size:1.1rem; margin-bottom:16px; color:var(--gold);">なぜイギリスが最初に産業革命を起こせたのか？</h3>
+      <div class="two-col">
+        <div>
+          <div class="col-title">✅ イギリスの有利な条件</div>
+          <ul class="card ul" style="padding:0; list-style:none;">
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:var(--gold)">▸</span>石炭・鉄などの資源が豊富
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:var(--gold)">▸</span>植民地から安い原料を輸入できた
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:var(--gold)">▸</span>名誉革命後、議会政治が安定していた
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:var(--gold)">▸</span>海に囲まれ海外貿易が盛んだった
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-title">📢 産業革命が生んだ問題</div>
+          <ul class="card ul" style="padding:0; list-style:none;">
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#d94a4a">▸</span>都市への人口集中・スラム化
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#d94a4a">▸</span>子どもや女性が工場で低賃金労働
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#d94a4a">▸</span>大気・水質汚染などの公害
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#d94a4a">▸</span>→マルクスらが社会主義を主張
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 3. 帝国主義 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 03</span>
+      <h2>帝国主義 — 強国が世界を分け合う</h2>
+    </div>
+    <div class="highlight">
+      <strong>ポイント：</strong>産業革命で豊かになった欧米列強は、原料の供給地・製品の市場を求めてアジア・アフリカへ進出。
+      武力で占領し<strong>「植民地」</strong>にした。これを<strong>「帝国主義」</strong>という。
+    </div>
+    <div class="card-grid">
+      <div class="card" style="--card-accent: #c93c3c;">
+        <span class="card-icon">🌍</span>
+        <span class="card-tag">植民地支配</span>
+        <h3>アフリカの分割</h3>
+        <p>19世紀末にはアフリカのほぼ全土がイギリス・フランス・ドイツなどの植民地に。現地の文化や国境は無視され、強制労働や搾取が行われた。</p>
+      </div>
+      <div class="card" style="--card-accent: #d9943c;">
+        <span class="card-icon">🌏</span>
+        <span class="card-tag">アジアへの進出</span>
+        <h3>インド・東南アジアを支配</h3>
+        <p>イギリスはインドをほぼ完全支配。インドで作った綿織物を破壊し、安い綿製品を輸出して現地の産業を壊した。東南アジアも次々に植民地化された。</p>
+      </div>
+      <div class="card" style="--card-accent: #6a9a4a;">
+        <span class="card-icon">💡</span>
+        <span class="card-tag">帝国主義の論理</span>
+        <h3>「文明化の使命」という口実</h3>
+        <p>「未開の人々に文明を教えるのは白人の義務だ」という考えを使い、侵略を正当化した。これが欧米の人種差別的な優越意識の表れでもあった。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 4. アヘン戦争 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 04</span>
+      <h2>アヘン戦争 — 中国（清）の敗北とアジアの衝撃</h2>
+    </div>
+    <div class="big-card">
+      <div class="two-col">
+        <div>
+          <div class="col-title">📖 アヘン戦争とは？（1840〜42年）</div>
+          <p style="font-size:0.88rem; color:rgba(245,239,224,0.8); line-height:1.9; margin-bottom:12px;">
+            イギリスは中国から大量の茶を輸入していたが、中国は英国製品を買わなかった。
+            そこでイギリスはインドで作った<strong style="color:var(--gold)">「アヘン（麻薬）」</strong>を中国に密輸して貿易の赤字を解消。
+          </p>
+          <p style="font-size:0.88rem; color:rgba(245,239,224,0.8); line-height:1.9;">
+            清がアヘンを没収・廃棄すると、イギリスは軍事力で攻撃。圧倒的な近代軍に清は敗れ、
+            <strong style="color:var(--gold)">南京条約</strong>を結ばされた。
+          </p>
+        </div>
+        <div>
+          <div class="col-title">⚡ 日本への衝撃</div>
+          <p style="font-size:0.88rem; color:rgba(245,239,224,0.8); line-height:1.9; margin-bottom:12px;">
+            「大国・清がたった1年で敗れた」というニュースは日本中を震撼させた。
+          </p>
+          <ul style="list-style:none; padding:0;">
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#f0d080">▸</span>「日本も同じ目に遭う！」という危機感
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#f0d080">▸</span>幕府が「異国船打払令」を緩和（1842年）
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#f0d080">▸</span>蘭学者・兵学者が軍備強化を主張
+            </li>
+            <li style="padding:4px 0 4px 16px; position:relative; font-size:0.85rem; color:rgba(245,239,224,0.8); line-height:1.7;">
+              <span style="position:absolute;left:0;color:#f0d080">▸</span>「鎖国のままでいいのか？」議論が高まる
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:24px;">
+        <strong>南京条約の内容：</strong>香港をイギリスに割譲・賠償金の支払い・5つの港を開港。
+        これはアジア初の<strong>不平等条約</strong>で、後に日本も同じ形を押しつけられる。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 5. ペリー来航 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 05</span>
+      <h2>ペリー来航 — 黒船が幕府を揺るがした</h2>
+    </div>
+    <div class="highlight">
+      <strong>背景：</strong>アメリカは太平洋航路の開拓・捕鯨船の補給基地・日本との貿易を求めて日本に注目していた。
+    </div>
+    <div class="card-grid">
+      <div class="card" style="--card-accent: #2a5f8a;">
+        <span class="card-icon">⚓</span>
+        <span class="card-tag">1853年6月</span>
+        <h3>ペリー第1回来航</h3>
+        <p>アメリカ東インド艦隊司令官ペリーが4隻の軍艦（黒船）で浦賀（神奈川県）に来航。蒸気船の煙と大砲に江戸の人々は大パニックになった。</p>
+        <ul>
+          <li>「泰平の眠りを覚ます蒸気船、たった4杯で夜も眠れず」</li>
+          <li>開国と通商を求める大統領の国書を提出</li>
+          <li>返答を求めて翌年の再来航を予告して去った</li>
+        </ul>
+      </div>
+      <div class="card" style="--card-accent: #8a5a2a;">
+        <span class="card-icon">🤔</span>
+        <span class="card-tag">幕府の対応</span>
+        <h3>幕府の大混乱</h3>
+        <p>幕府は前例のない事態に対応できず、異例にも<strong style="color:var(--gold)">全国の大名や朝廷に意見を求めた</strong>。これが幕府の権威低下を招く皮肉な結果になった。</p>
+        <ul>
+          <li>開国派 vs. 鎖国（攘夷）派が対立</li>
+          <li>朝廷（天皇）が政治に関与し始める</li>
+          <li>幕府の「決定力」の弱さが露わに</li>
+        </ul>
+      </div>
+      <div class="card" style="--card-accent: #2a8a5f;">
+        <span class="card-icon">📅</span>
+        <span class="card-tag">1854年3月</span>
+        <h3>ペリー第2回来航</h3>
+        <p>7隻に増やして再来航したペリー。幕府はついに屈服し、<strong style="color:var(--gold)">日米和親条約</strong>を締結。200年以上続いた「鎖国」が事実上終わった。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 6. 条約 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 06</span>
+      <h2>開国の条約 — 和親条約と修好通商条約</h2>
+    </div>
+    <table class="treaty-table">
+      <thead>
+        <tr>
+          <th>条約名</th>
+          <th>年</th>
+          <th>相手国</th>
+          <th>主な内容</th>
+          <th>問題点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong style="color:var(--gold-light)">日米和親条約</strong></td>
+          <td>1854年</td>
+          <td>アメリカ</td>
+          <td>下田・函館の開港、漂流民の保護、最恵国待遇</td>
+          <td>貿易はまだ認めず</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--gold-light)">日英・日露・日蘭和親条約</strong></td>
+          <td>1854〜55年</td>
+          <td>英・露・蘭</td>
+          <td>同様の条約を次々と締結</td>
+          <td>欧米列強への門戸開放が加速</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--gold-light)">日米修好通商条約</strong></td>
+          <td>1858年</td>
+          <td>アメリカ</td>
+          <td>神奈川・長崎など5港開港、自由貿易の開始</td>
+          <td><span class="bad-tag">不平等条約！</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="big-card" style="margin-top:32px;">
+      <h3 style="font-family:'Noto Serif JP',serif; font-size:1.1rem; color:var(--gold); margin-bottom:20px;">⚠️ 不平等条約の2大問題点</h3>
+      <div class="two-col">
+        <div>
+          <div class="col-title" style="color:#d94a4a;">① 治外法権（領事裁判権）</div>
+          <p style="font-size:0.88rem; color:rgba(245,239,224,0.8); line-height:1.9;">
+            日本国内でアメリカ人が罪を犯しても、日本の法律で裁けない。
+            アメリカ領事が裁く決まりで、日本は主権を侵害された状態だった。
+          </p>
+        </div>
+        <div>
+          <div class="col-title" style="color:#d94a4a;">② 関税自主権がない</div>
+          <p style="font-size:0.88rem; color:rgba(245,239,224,0.8); line-height:1.9;">
+            日本が輸入品にかける関税を自分で決められない。
+            安い外国製品が大量に入ってきて日本の産業がダメージを受けた。
+          </p>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:20px;">
+        この不平等条約の解消は<strong>明治政府の最大課題</strong>となり、岩倉使節団の派遣（1871年）や
+        陸奥宗光・小村寿太郎による条約改正交渉（1894・1911年）につながる。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 7. 開国の影響 ========= -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">CHAPTER 07</span>
+      <h2>開国が日本社会に与えた影響</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card" style="--card-accent: #d94a4a;">
+        <span class="card-icon">📈</span>
+        <span class="card-tag">経済の混乱</span>
+        <h3>物価が急上昇！</h3>
+        <p>貿易開始後、生糸・茶などが大量輸出されて国内品が不足。生活必需品の値段が急騰し、庶民の生活が苦しくなった。</p>
+      </div>
+      <div class="card" style="--card-accent: #8a2a8a;">
+        <span class="card-icon">🔥</span>
+        <span class="card-tag">政治の激化</span>
+        <h3>尊王攘夷運動の台頭</h3>
+        <p>「天皇を尊び、外国人を追い払え！」という運動が盛んになった。長州・薩摩などの有力藩が幕府に反発を強め、幕末の動乱が始まる。</p>
+      </div>
+      <div class="card" style="--card-accent: #2a5f8a;">
+        <span class="card-icon">📉</span>
+        <span class="card-tag">幕府の衰退</span>
+        <h3>幕府の権威が崩壊</h3>
+        <p>条約締結を朝廷の許可なく進めたことへの批判が高まった。幕府は安政の大獄（1858年）で反対派を弾圧したが、桜田門外の変（1860年）で大老・井伊直弼が暗殺され権威が地に落ちた。</p>
+      </div>
+    </div>
+    <div class="highlight" style="margin-top:32px;">
+      <strong>まとめ：</strong>開国によって幕府への不満が爆発し、薩摩・長州を中心とする
+      「倒幕運動」が高まっていった。これが<strong>明治維新（1868年）</strong>へとつながる流れとなる。
+    </div>
+  </div>
+</section>
+
+<!-- ========= まとめタイムライン ========= -->
+<section class="summary-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">SUMMARY</span>
+      <h2>歴史の大きな流れを整理</h2>
+    </div>
+    <div class="flow-diagram">
+      <div class="flow-box">
+        <span class="year">1776年</span>
+        <span class="event">アメリカ<br>独立革命</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">1789年</span>
+        <span class="event">フランス<br>革命</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">18世紀後半</span>
+        <span class="event">産業革命<br>（英）</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">19世紀</span>
+        <span class="event">帝国主義<br>植民地化</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">1840年</span>
+        <span class="event">アヘン<br>戦争</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">1853年</span>
+        <span class="event">ペリー<br>来航</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">1854年</span>
+        <span class="event">日米<br>和親条約</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box">
+        <span class="year">1858年</span>
+        <span class="event">修好通商<br>条約</span>
+      </div>
+      <div class="flow-connector">→</div>
+      <div class="flow-box" style="background:rgba(201,168,76,0.25); border-color:var(--gold);">
+        <span class="year">1868年</span>
+        <span class="event" style="color:var(--gold)">明治<br>維新へ</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= 重要語句 ========= -->
+<section class="keyword-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">KEYWORDS</span>
+      <h2>テストに出る重要語句</h2>
+    </div>
+    <div class="keyword-grid">
+      <div class="keyword-item">絶対王政<span class="kw-ruby">ぜったいおうせい</span></div>
+      <div class="keyword-item">市民革命<span class="kw-ruby">しみんかくめい</span></div>
+      <div class="keyword-item">独立宣言<span class="kw-ruby">どくりつせんげん</span></div>
+      <div class="keyword-item">フランス革命<span class="kw-ruby">かくめい</span></div>
+      <div class="keyword-item">人権宣言<span class="kw-ruby">じんけんせんげん</span></div>
+      <div class="keyword-item">啓蒙思想<span class="kw-ruby">けいもうしそう</span></div>
+      <div class="keyword-item">産業革命<span class="kw-ruby">さんぎょうかくめい</span></div>
+      <div class="keyword-item">蒸気機関<span class="kw-ruby">じょうききかん</span></div>
+      <div class="keyword-item">資本主義<span class="kw-ruby">しほんしゅぎ</span></div>
+      <div class="keyword-item">帝国主義<span class="kw-ruby">ていこくしゅぎ</span></div>
+      <div class="keyword-item">植民地<span class="kw-ruby">しょくみんち</span></div>
+      <div class="keyword-item">アヘン戦争<span class="kw-ruby">せんそう</span></div>
+      <div class="keyword-item">南京条約<span class="kw-ruby">なんきんじょうやく</span></div>
+      <div class="keyword-item">黒船<span class="kw-ruby">くろふね</span></div>
+      <div class="keyword-item">ペリー</div>
+      <div class="keyword-item">日米和親条約<span class="kw-ruby">にちべいわしんじょうやく</span></div>
+      <div class="keyword-item">日米修好通商条約<span class="kw-ruby">しゅうこうつうしょうじょうやく</span></div>
+      <div class="keyword-item">治外法権<span class="kw-ruby">ちがいほうけん</span></div>
+      <div class="keyword-item">関税自主権<span class="kw-ruby">かんぜいじしゅけん</span></div>
+      <div class="keyword-item">尊王攘夷<span class="kw-ruby">そんのうじょうい</span></div>
+      <div class="keyword-item">安政の大獄<span class="kw-ruby">あんせいのたいごく</span></div>
+      <div class="keyword-item">桜田門外の変<span class="kw-ruby">さくらだもんがいのへん</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= FOOTER ========= -->
+<footer>
+  <p>中学社会まとめ｜欧米の近代化・進出と日本の開国</p>
+</footer>
+
+<script>
+  // Intersection Observer for animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, entry.target.dataset.delay || 0);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.card, .big-card, .tl-item, .flow-box').forEach((el, i) => {
+    el.dataset.delay = (i % 4) * 100;
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
